@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+  <meta charset="UTF-8">
+
+  <meta name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+  <title>Ultimate Todo App</title>
+
+  <link rel="stylesheet"
+        href="style.css">
+
+  <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
+
+</head>
+
+<body>
+
+<div class="app">
+
+  <aside class="sidebar">
+
+    <div class="logo">
+
+      <i class="fa-solid fa-check-double"></i>
+
+      <h2>Taskify</h2>
+
+    </div>
+
+    <ul>
+
+      <li class="active">
+        <i class="fa-solid fa-house"></i>
+        Dashboard
+      </li>
+
+      <li>
+        <i class="fa-solid fa-list"></i>
+        All Tasks
+      </li>
+
+      <li>
+        <i class="fa-solid fa-star"></i>
+        Important
+      </li>
+
+      <li>
+        <i class="fa-solid fa-circle-check"></i>
+        Completed
+      </li>
+
+      <li id="statisticsBtn">
+        <i class="fa-solid fa-chart-simple"></i>
+        Statistics
+      </li>
+
+      <li id="settingsBtn">
+        <i class="fa-solid fa-gear"></i>
+        Settings
+      </li>
+
+    </ul>
+
+  </aside>
+
+  <main class="main">
+
+
+    <div class="top">
+
+      <div>
+
+        <h1>Hello Developer 👋</h1>
+
+        <p>Manage your tasks efficiently</p>
+
+      </div>
+
+      <div id="clock"
+           class="clock"></div>
+
+    </div>
+
+
+    <div class="stats">
+
+      <div class="card purple">
+
+        <i class="fa-solid fa-list-check"></i>
+
+        <div>
+
+          <h2 id="totalTasks">0</h2>
+
+          <span>Total Tasks</span>
+
+        </div>
+
+      </div>
+
+      <div class="card blue">
+
+        <i class="fa-solid fa-circle-check"></i>
+
+        <div>
+
+          <h2 id="completedTasks">0</h2>
+
+          <span>Completed</span>
+
+        </div>
+
+      </div>
+
+      <div class="card orange">
+
+        <i class="fa-solid fa-hourglass-half"></i>
+
+        <div>
+
+          <h2 id="pendingTasks">0</h2>
+
+          <span>Pending</span>
+
+        </div>
+
+      </div>
+
+    </div>
+
+
+    <div class="todo-box">
+
+
+      <div class="todo-inputs">
+
+        <input type="text"
+               id="todoInput"
+               placeholder="Add a task...">
+
+        <select id="priority">
+
+          <option value="Low">Low</option>
+
+          <option value="Medium">Medium</option>
+
+          <option value="High">High</option>
+
+        </select>
+
+        <input type="date"
+               id="dueDate">
+
+        <button id="addBtn">
+
+          <i class="fa-solid fa-plus"></i>
+
+          Add
+
+        </button>
+
+      </div>
+
+      <div class="filters">
+
+        <input type="text"
+               id="searchInput"
+               placeholder="Search tasks...">
+
+        <select id="filterStatus">
+
+          <option value="all">All</option>
+
+          <option value="active">Active</option>
+
+          <option value="completed">Completed</option>
+
+        </select>
+
+      </div>
+
+      <div class="progress-wrapper">
+
+        <div class="progress-text">
+
+          <span>Progress</span>
+
+          <span id="progressPercent">0%</span>
+
+        </div>
+
+        <div class="progress-bar">
+
+          <div class="progress-fill"
+               id="progressFill"></div>
+
+        </div>
+
+      </div>
+
+      <ul id="todoList"></ul>
+
+    </div>
+
+  </main>
+
+</div>
+
+<div class="settings-panel"
+     id="settingsPanel">
+
+  <div class="settings-content">
+
+    <div class="settings-header">
+
+      <h2>⚙️ Settings</h2>
+
+      <button id="closeSettings">
+        ✖
+      </button>
+
+    </div>
+
+    <div class="setting-item">
+
+      <span>Dark / Light Mode</span>
+
+      <button id="toggleTheme">
+        Toggle
+      </button>
+
+    </div>
+
+    <div class="setting-item">
+
+      <span>Delete All Tasks</span>
+
+      <button id="clearTasks">
+        Delete
+      </button>
+
+    </div>
+
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
